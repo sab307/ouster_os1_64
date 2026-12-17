@@ -1,5 +1,15 @@
 # ouster_os1_64
 
+First source
+```
+cd ouster_os1_64/
+source /opt/ros/jazzy/setup.bash
+```
+Then build and source the package
+```
+colcon build
+source install/setup.bash
+```
 
 First LiDAR
 ```
